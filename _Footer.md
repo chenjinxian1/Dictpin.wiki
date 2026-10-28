@@ -1,0 +1,1 @@
+Dictpin 源码开发版 · 内容以 [仓库文档](https://github.com/chenjinxian1/Dictpin/tree/main/docs) 和 [更新日志](https://github.com/chenjinxian1/Dictpin/blob/main/CHANGELOG.md) 为准 · [MIT License](https://github.com/chenjinxian1/Dictpin/blob/main/LICENSE)

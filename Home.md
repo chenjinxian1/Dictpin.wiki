@@ -1,3 +1,5 @@
+**中文** | [[English|English-Home]]
+
 # Dictpin Wiki
 
 **Dictpin 是一个小巧的 Windows 桌面听写工具：说话、检查、复制或自动粘贴，然后继续手头的事。**
